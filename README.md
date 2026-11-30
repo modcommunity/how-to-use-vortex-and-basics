@@ -44,6 +44,7 @@ In this guide we will show you how to use [Vortex](https://www.nexusmods.com/vor
     - [About](#about)
 - [The Account Menu](#the-account-menu)
 - [What's Next?](#whats-next)
+- [Managing Those Mods In The GameSpice App (Experimental)](#managing-those-mods-in-the-gamespice-app-experimental)
 - [Notes](#notes)
 - [See Also!](#see-also)
 - [Conclusion](#conclusion)
@@ -423,6 +424,35 @@ Since the mod installation process can differ slightly from game to game, we wil
 * Find a mod on [Nexus Mods](https://www.nexusmods.com/) and click the **Mod Manager Download** button. The mod will be sent to Vortex's [Download Manager](#the-download-manager).
 * Install and enable the mod, then let Vortex **deploy** it to your game.
 * Launch your game and enjoy your mods!
+
+## Managing Those Mods In The GameSpice App (Experimental)
+[**GameSpice**](https://gamespice.net) is our **open source** gaming platform (games, mods, servers and addons), and the [GameSpice App](https://gamespice.net/app) is its desktop home for Windows, Linux and macOS. The source is on [GitHub](https://github.com/gamespice-platform/app) under GPL-3.0.
+
+**EXPERIMENTAL** - The app is partially tested and only some games have been tried. Use it next to Vortex, not instead of it.
+
+**Install** - On Linux, run this (no root needed). On Windows and macOS, download the installer from the [releases page](https://github.com/gamespice-platform/app/releases).
+
+```bash
+curl -fsSL https://gamespice.net/install.sh | sh
+```
+
+**Reading Vortex's mods** - The app can read Vortex's library for Valheim, V Rising, Sons Of The Forest, 7 Days To Die, Grand Theft Auto V, Garry's Mod and Team Fortress 2. Other Vortex games are not read. It can also adopt mods already sitting in a game folder, which copies them into its library (this needs the game to be in the app's supported list).
+
+![GameSpice App adopting mods from Vortex](https://raw.githubusercontent.com/modcommunity/how-to-use-vortex-and-basics/main/images/gamespice-adopt.webp)
+
+**Importing a mod** - The app does not download from CurseForge or Nexus Mods itself. Download the archive in Vortex or your browser, then drag it onto the app window or use its import dialog. It goes into the library as a local mod.
+
+![GameSpice App importing a mod archive](https://raw.githubusercontent.com/modcommunity/how-to-use-vortex-and-basics/main/images/gamespice-import-mod.webp)
+
+**Enabling and ordering** - Imported mods can be enabled, disabled and ordered, and deployed into the game folder. Sandboxes are named mod sets per game with their own load order, and the game folder can be restored afterwards.
+
+![GameSpice App imported mods list](https://raw.githubusercontent.com/modcommunity/how-to-use-vortex-and-basics/main/images/gamespice-local-mods.webp)
+
+![GameSpice App sandboxes](https://raw.githubusercontent.com/modcommunity/how-to-use-vortex-and-basics/main/images/gamespice-sandboxes.webp)
+
+Support per game is separate from reading Vortex, and all of it is untested so far, so do not remove your Vortex profiles or deployments until you have checked the result in game.
+
+Found a bug? Please report it in the [issue tracker](https://github.com/gamespice-platform/app/issues).
 
 ## Notes
 * We are not affiliated with [Nexus Mods](https://www.nexusmods.com/) or [Black Tree Gaming Ltd.](https://www.nexusmods.com/) in any way. This guide is created independently by the modding community to help users understand how to use Vortex and its features.
